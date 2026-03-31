@@ -9,8 +9,6 @@ According to a recent study published by Next Move Strategy Consulting, the glob
 
 [**Download FREE Sample**](https://www.nextmsc.com/hemp-derivatives-market-ag3839/request-sample)
 
-This projected trajectory contrasts with some other market reports that forecast more conservative or variable growth rates, underscoring differing methodologies among analysts. For instance, certain independent market studies estimate global revenues may reach around USD 15.2 billion by 2030, with a CAGR of roughly 15.3 % from 2024 to 2030 under traditional segmentation approaches.
-
 **Drivers of Industry Expansion**
 
 Several factors are fueling the broader market’s growth:
